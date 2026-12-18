@@ -1,0 +1,224 @@
+{
+  "id": "gaps",
+  "label": "Mid-shift gaps",
+  "blurb": "Percival went home sick with rooms left, and 305 became a checkout.",
+  "clock": "11:20 AM",
+  "offShift": [
+    "percival"
+  ],
+  "rooms": [
+    {
+      "number": "101",
+      "status": "VC",
+      "assignee": "gawain"
+    },
+    {
+      "number": "102",
+      "status": "OC",
+      "assignee": "gawain"
+    },
+    {
+      "number": "103",
+      "status": "OC",
+      "assignee": "gawain"
+    },
+    {
+      "number": "104",
+      "status": "VC",
+      "assignee": "gawain"
+    },
+    {
+      "number": "105",
+      "status": "OD",
+      "assignee": "gawain",
+      "inProgress": true
+    },
+    {
+      "number": "106",
+      "status": "VR",
+      "assignee": null
+    },
+    {
+      "number": "107",
+      "status": "OD",
+      "assignee": "gawain"
+    },
+    {
+      "number": "108",
+      "status": "VD",
+      "assignee": "gawain",
+      "lateCheckout": "1 PM"
+    },
+    {
+      "number": "109",
+      "status": "OD",
+      "assignee": "gawain"
+    },
+    {
+      "number": "110",
+      "status": "OD",
+      "assignee": "gawain"
+    },
+    {
+      "number": "201",
+      "status": "VC",
+      "assignee": "elaine"
+    },
+    {
+      "number": "202",
+      "status": "OC",
+      "assignee": "elaine"
+    },
+    {
+      "number": "203",
+      "status": "OC",
+      "assignee": "elaine"
+    },
+    {
+      "number": "204",
+      "status": "VC",
+      "assignee": "elaine",
+      "highPriority": true,
+      "note": "VIP arriving 2 PM"
+    },
+    {
+      "number": "205",
+      "status": "OD",
+      "assignee": "elaine",
+      "inProgress": true
+    },
+    {
+      "number": "206",
+      "status": "VR",
+      "assignee": null,
+      "dnd": true
+    },
+    {
+      "number": "207",
+      "status": "OD",
+      "assignee": "elaine"
+    },
+    {
+      "number": "208",
+      "status": "VD",
+      "assignee": "elaine"
+    },
+    {
+      "number": "209",
+      "status": "OD",
+      "assignee": "elaine",
+      "highPriority": true,
+      "note": "Early check-in requested for noon"
+    },
+    {
+      "number": "210",
+      "status": "OD",
+      "assignee": "elaine"
+    },
+    {
+      "number": "301",
+      "status": "VC",
+      "assignee": "percival"
+    },
+    {
+      "number": "302",
+      "status": "OC",
+      "assignee": "percival",
+      "note": "Guest asked for extra towels"
+    },
+    {
+      "number": "303",
+      "status": "OC",
+      "assignee": "percival"
+    },
+    {
+      "number": "304",
+      "status": "VC",
+      "assignee": "percival"
+    },
+    {
+      "number": "305",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "306",
+      "status": "VR",
+      "assignee": null
+    },
+    {
+      "number": "307",
+      "status": "OD",
+      "assignee": "percival",
+      "highPriority": true,
+      "note": "VIP arriving 3 PM"
+    },
+    {
+      "number": "308",
+      "status": "VD",
+      "assignee": "percival"
+    },
+    {
+      "number": "309",
+      "status": "OD",
+      "assignee": "percival"
+    },
+    {
+      "number": "310",
+      "status": "OD",
+      "assignee": "percival"
+    },
+    {
+      "number": "401",
+      "status": "VC",
+      "assignee": "lynette"
+    },
+    {
+      "number": "402",
+      "status": "OC",
+      "assignee": "lynette"
+    },
+    {
+      "number": "403",
+      "status": "OC",
+      "assignee": "lynette",
+      "note": "Dog in room · use the allergy-safe vacuum"
+    },
+    {
+      "number": "404",
+      "status": "VD",
+      "assignee": "lynette",
+      "inProgress": true
+    },
+    {
+      "number": "405",
+      "status": "OD",
+      "assignee": "lynette"
+    },
+    {
+      "number": "406",
+      "status": "OOO",
+      "assignee": null
+    },
+    {
+      "number": "407",
+      "status": "OD",
+      "assignee": "gawain"
+    },
+    {
+      "number": "408",
+      "status": "VD",
+      "assignee": "gawain"
+    },
+    {
+      "number": "409",
+      "status": "OD",
+      "assignee": "elaine"
+    },
+    {
+      "number": "410",
+      "status": "OD",
+      "assignee": "percival"
+    }
+  ]
+}

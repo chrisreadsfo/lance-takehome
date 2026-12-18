@@ -1,0 +1,219 @@
+{
+  "id": "planning",
+  "label": "Shift planning",
+  "blurb": "Start of day. Nothing is assigned yet.",
+  "clock": "7:30 AM",
+  "offShift": [],
+  "rooms": [
+    {
+      "number": "101",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "102",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "103",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "104",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "105",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "106",
+      "status": "VR",
+      "assignee": null
+    },
+    {
+      "number": "107",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "108",
+      "status": "VD",
+      "assignee": null,
+      "lateCheckout": "1 PM"
+    },
+    {
+      "number": "109",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "110",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "201",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "202",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "203",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "204",
+      "status": "VD",
+      "assignee": null,
+      "highPriority": true,
+      "note": "VIP arriving 2 PM"
+    },
+    {
+      "number": "205",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "206",
+      "status": "VR",
+      "assignee": null,
+      "dnd": true
+    },
+    {
+      "number": "207",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "208",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "209",
+      "status": "OD",
+      "assignee": null,
+      "highPriority": true,
+      "note": "Early check-in requested for noon"
+    },
+    {
+      "number": "210",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "301",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "302",
+      "status": "OD",
+      "assignee": null,
+      "note": "Guest asked for extra towels"
+    },
+    {
+      "number": "303",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "304",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "305",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "306",
+      "status": "VR",
+      "assignee": null
+    },
+    {
+      "number": "307",
+      "status": "OD",
+      "assignee": null,
+      "highPriority": true,
+      "note": "VIP arriving 3 PM"
+    },
+    {
+      "number": "308",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "309",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "310",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "401",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "402",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "403",
+      "status": "OD",
+      "assignee": null,
+      "note": "Dog in room · use the allergy-safe vacuum"
+    },
+    {
+      "number": "404",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "405",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "406",
+      "status": "OOO",
+      "assignee": null
+    },
+    {
+      "number": "407",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "408",
+      "status": "VD",
+      "assignee": null
+    },
+    {
+      "number": "409",
+      "status": "OD",
+      "assignee": null
+    },
+    {
+      "number": "410",
+      "status": "OD",
+      "assignee": null
+    }
+  ]
+}

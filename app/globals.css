@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — see docs/style-guide.md. Light mode only for now.
+ * Defined in @theme so each becomes a utility (bg-ink, text-meta, animate-sheet…).
+ * Use Tailwind's default scale where it matches (text-xs/sm/base/lg/2xl, rounded-lg/2xl/3xl).
+ */
+@theme {
+  --color-ink: #000000;
+  --color-ink-muted: #545454;
+  --color-ink-subtle: #818181;
+  --color-canvas: #ffffff;
+  --color-surface-2: #f4f4f5;
+  --color-line: #e9e9e9;
+  --color-track: #ececec;
+  --color-todo: #b9b9b9;
+  --color-ok: #1f9e73;
+  --color-ok-bright: #2bca95;
+  --color-ok-wash: #e8f7f0;
+  --color-danger: #c62f3a;
+  --color-danger-wash: #fbeaeb;
+  --color-warn: #a16207;
+  --color-auto: #3b82f6;
+  --color-auto-wash: #eaf1fd;
+  --color-on-ink: #ffffff;
+  --color-toast: #111111;
+
+  /* Type steps between Tailwind's defaults */
+  --text-micro: 0.6875rem; /* 11px */
+  --text-micro--line-height: 1rem;
+  --text-meta: 0.8125rem; /* 13px */
+  --text-meta--line-height: 1.125rem;
+  --text-label: 0.9375rem; /* 15px */
+  --text-label--line-height: 1.25rem;
+  --text-headline: 1.375rem; /* 22px */
+  --text-headline--line-height: 1.2;
+  --text-stat: 1.75rem; /* 28px */
+  --text-stat--line-height: 1;
+
+  --animate-sheet: sheet-up 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-fade: fade-in 180ms ease-out;
+  --animate-toast: toast-in 200ms ease-out;
+
+  @keyframes sheet-up {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes toast-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), -apple-system, system-ui, sans-serif;
+}
+
+/* Safe-area aware spacing so notches and home indicators never cover UI. */
+@utility pt-safe {
+  padding-top: max(env(safe-area-inset-top), --spacing(4));
+}
+/* Exactly the home-indicator inset (0 on phones without one) — for the tab bar. */
+@utility pb-home-indicator {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+/* The inset, but at least a comfortable gap — for sheets and page ends. */
+@utility pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), --spacing(4));
+}
+
+html {
+  background: var(--color-canvas);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  color: var(--color-ink);
+  font-feature-settings: "tnum";
+}
